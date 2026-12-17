@@ -37,7 +37,7 @@ export default function Hero() {
 
         ctx.beginPath()
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2)
-        ctx.fillStyle = `rgba(0, 255, 135, ${p.alpha})`
+        ctx.fillStyle = `rgba(214, 106, 60, ${p.alpha})`
         ctx.fill()
       })
 
@@ -51,7 +51,7 @@ export default function Hero() {
             ctx.beginPath()
             ctx.moveTo(particles[i].x, particles[i].y)
             ctx.lineTo(particles[j].x, particles[j].y)
-            ctx.strokeStyle = `rgba(0, 255, 135, ${0.05 * (1 - dist / 120)})`
+            ctx.strokeStyle = `rgba(214, 106, 60, ${0.05 * (1 - dist / 120)})`
             ctx.lineWidth = 0.5
             ctx.stroke()
           }
@@ -88,7 +88,7 @@ export default function Hero() {
       {/* Grid overlay */}
       <div className="absolute inset-0 opacity-[0.03]"
         style={{
-          backgroundImage: 'linear-gradient(#00ff87 1px, transparent 1px), linear-gradient(90deg, #00ff87 1px, transparent 1px)',
+          backgroundImage: 'linear-gradient(#D66A3C 1px, transparent 1px), linear-gradient(90deg, #D66A3C 1px, transparent 1px)',
           backgroundSize: '80px 80px'
         }}
       />
@@ -108,7 +108,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 border border-border bg-surface px-4 py-2 mb-8"
           >
             <span className="w-2 h-2 rounded-full bg-accent animate-pulse-slow" />
-            <span className="font-mono text-xs text-muted tracking-widest uppercase">Available for work</span>
+            <span className="font-mono text-xs text-muted tracking-widest uppercase">Available for projects</span>
           </motion.div>
 
           {/* Name */}
@@ -118,11 +118,11 @@ export default function Hero() {
             transition={{ delay: 0.3, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           >
             <h1 className="font-display leading-none mb-2">
-              <span className="block text-[clamp(5rem,15vw,14rem)] text-white tracking-wider">
-                AKRAM
+              <span className="block text-[clamp(4rem,12vw,10rem)] text-white tracking-wider">
+                ARC TECH
               </span>
               <span className="block text-[clamp(1rem,2vw,2rem)] text-muted tracking-[0.3em]">
-                FULLSTACK & FLUTTER DEVELOPER
+                SOFTWARE & DIGITAL SOLUTIONS
               </span>
             </h1>
           </motion.div>
@@ -134,11 +134,7 @@ export default function Hero() {
             transition={{ delay: 0.6 }}
             className="font-body text-muted text-lg max-w-xl mt-8 leading-relaxed"
           >
-            I build scalable web apps with the{' '}
-            <span className="text-accent font-medium">MERN stack</span> and
-            cross-platform mobile apps with{' '}
-            <span className="text-accent font-medium">Flutter & Supabase</span>.
-            One dev. Two worlds. Zero compromise.
+            We build modern <span className="text-accent font-medium">websites</span>, mobile apps and digital solutions tailored to your business.
           </motion.p>
 
           {/* Tech badges */}
@@ -166,10 +162,10 @@ export default function Hero() {
               onClick={scrollToProjects}
               className="group relative font-mono text-sm bg-accent text-bg px-8 py-4 font-bold hover:bg-accent/90 transition-all duration-300 overflow-hidden"
             >
-              <span className="relative z-10">View My Work</span>
+              <span className="relative z-10">Explore Services</span>
               <div className="absolute inset-0 bg-accent2 translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
               <span className="absolute inset-0 flex items-center justify-center font-mono text-sm text-bg font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                View My Work
+                Explore Services
               </span>
             </button>
             <button
@@ -197,7 +193,7 @@ export default function Hero() {
 
       {/* Corner decorations */}
       <div className="absolute top-32 right-6 md:right-12 font-mono text-xs text-muted/30 flex flex-col items-end gap-1">
-        <span>01 / PORTFOLIO</span>
+        <span>01 / ARC TECH</span>
         <span className="text-accent/30">2026</span>
       </div>
     </section>

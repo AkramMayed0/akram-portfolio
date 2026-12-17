@@ -47,7 +47,7 @@ export default function Cursor() {
         style={{
           width: 40, height: 40,
           borderRadius: '50%',
-          border: `1px solid rgba(0, 255, 135, ${hovering ? 0.5 : 0.2})`,
+          border: `1px solid rgba(214, 106, 60, ${hovering ? 0.5 : 0.2})`,
           transform: `scale(${hovering ? 1.5 : 1})`,
           transition: 'transform 0.2s, border-color 0.2s'
         }}
@@ -60,7 +60,7 @@ export default function Cursor() {
         style={{
           width: 8, height: 8,
           borderRadius: '50%',
-          background: '#00ff87',
+          background: '#D66A3C',
           transform: `scale(${clicking ? 0.5 : 1})`,
           transition: 'transform 0.1s'
         }}

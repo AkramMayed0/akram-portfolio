@@ -10,7 +10,7 @@ export default function Loader() {
       {/* Grid background */}
       <div className="absolute inset-0 opacity-5"
         style={{
-          backgroundImage: 'linear-gradient(#00ff87 1px, transparent 1px), linear-gradient(90deg, #00ff87 1px, transparent 1px)',
+          backgroundImage: 'linear-gradient(#D66A3C 1px, transparent 1px), linear-gradient(90deg, #D66A3C 1px, transparent 1px)',
           backgroundSize: '60px 60px'
         }}
       />
@@ -23,9 +23,7 @@ export default function Loader() {
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           className="relative"
         >
-          <span className="font-display text-8xl text-white tracking-widest">
-            AK
-          </span>
+          <img src="/arc-logo.png" alt="Arc Tech" className="w-48 h-auto" />
           <motion.span
             className="absolute -bottom-2 left-0 h-1 bg-gradient-to-r from-accent to-accent2"
             initial={{ width: 0 }}

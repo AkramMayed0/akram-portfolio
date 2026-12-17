@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 :root {
-  --accent: #00ff87;
-  --accent2: #0aefff;
+  --accent: #D66A3C;
+  --accent2: #F3F0E8;
 }
 
 * {
@@ -16,29 +16,29 @@
 html {
   scroll-behavior: smooth;
   scrollbar-width: thin;
-  scrollbar-color: #00ff87 #0f0f0f;
+  scrollbar-color: #D66A3C #182638;
 }
 
 body {
-  background-color: #080808;
-  color: #e8e8e8;
+  background-color: #111D2D;
+  color: #F3F0E8;
   font-family: 'DM Sans', sans-serif;
   overflow-x: hidden;
 }
 
 ::selection {
-  background: #00ff87;
-  color: #080808;
+  background: #D66A3C;
+  color: #111D2D;
 }
 
 ::-webkit-scrollbar {
   width: 4px;
 }
 ::-webkit-scrollbar-track {
-  background: #0f0f0f;
+  background: #182638;
 }
 ::-webkit-scrollbar-thumb {
-  background: #00ff87;
+  background: #D66A3C;
   border-radius: 2px;
 }
 
@@ -59,15 +59,15 @@ body::before {
 }
 
 .gradient-text {
-  background: linear-gradient(135deg, #00ff87, #0aefff);
+  background: linear-gradient(135deg, #D66A3C, #F3F0E8);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
 .glow-border {
-  border: 1px solid #00ff87;
-  box-shadow: 0 0 15px rgba(0, 255, 135, 0.15), inset 0 0 15px rgba(0, 255, 135, 0.05);
+  border: 1px solid #D66A3C;
+  box-shadow: 0 0 15px rgba(214, 106, 60, 0.15), inset 0 0 15px rgba(214, 106, 60, 0.05);
 }
 
 .card-hover {
@@ -75,11 +75,11 @@ body::before {
 }
 .card-hover:hover {
   transform: translateY(-4px);
-  box-shadow: 0 20px 60px rgba(0, 255, 135, 0.1);
+  box-shadow: 0 20px 60px rgba(214, 106, 60, 0.1);
 }
 
 .skill-bar-fill {
-  background: linear-gradient(90deg, #00ff87, #0aefff);
+  background: linear-gradient(90deg, #D66A3C, #F3F0E8);
   height: 2px;
   border-radius: 1px;
   transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);

@@ -58,13 +58,13 @@ function SkillBar({ name, level, inView, delay }) {
         <span className="font-mono text-sm text-text group-hover:text-accent transition-colors duration-300">
           {name}
         </span>
-        <span className="font-mono text-xs text-muted">{level}%</span>
+        
       </div>
       <div className="h-px bg-border relative overflow-hidden">
         <motion.div
           className="absolute top-0 left-0 h-full bg-gradient-to-r from-accent to-accent2"
           initial={{ width: 0 }}
-          animate={inView ? { width: `${level}%` } : { width: 0 }}
+          animate={inView ? { width: '100%' } : { width: 0 }}
           transition={{ duration: 1.2, delay, ease: [0.22, 1, 0.36, 1] }}
         />
       </div>
@@ -78,7 +78,7 @@ export default function Skills() {
   return (
     <section id="skills" ref={ref} className="relative py-32 overflow-hidden">
       <div className="absolute top-0 right-0 font-mono text-xs text-muted/20 p-6">
-        03 / SKILLS
+        03 / TECHNOLOGY
       </div>
 
       {/* Decorative */}
@@ -92,10 +92,10 @@ export default function Skills() {
           className="mb-16"
         >
           <p className="font-mono text-xs text-accent tracking-widest uppercase mb-4">
-            — What I Work With
+            — Our Technology
           </p>
           <h2 className="font-display text-5xl md:text-7xl text-white leading-none">
-            MY<br />
+            OUR<br />
             <span className="text-accent">STACK</span>
           </h2>
         </motion.div>
@@ -136,7 +136,7 @@ export default function Skills() {
           transition={{ delay: 0.8 }}
           className="mt-10 flex flex-wrap gap-3"
         >
-          {['JWT','Stripe', 'Cloudinary', 'Vite', 'Jest', 'Postman', 'GetX', 'Riverpod', 'Bloc', 'App Store', 'Play Store', 'VS Code', 'Linux'].map(tool => (
+          {['Vite', 'GitHub', 'Postman', 'Figma', 'VS Code', 'Linux'].map(tool => (
             <span
               key={tool}
               className="font-mono text-xs text-muted border border-border px-3 py-2 hover:text-accent hover:border-accent transition-all duration-300 cursor-default"

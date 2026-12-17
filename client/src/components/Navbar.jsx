@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 
 const links = ['About', 'Skills', 'Projects', 'Contact']
+const labels = { About: 'About', Skills: 'Technology', Projects: 'Services', Contact: 'Contact' }
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
@@ -34,14 +35,14 @@ export default function Navbar() {
           className="font-display text-3xl text-white hover:text-accent transition-colors duration-300"
           whileHover={{ scale: 1.05 }}
         >
-          AK<span className="text-accent">.</span>
+          <img src="/arc-logo.png" alt="Arc Tech" className="w-28 md:w-32 h-auto" />
         </motion.button>
 
         {/* Desktop nav */}
         <nav className="hidden md:flex items-center gap-8">
           {links.map((link, i) => (
             <motion.button
-              key={link}
+              key={labels[link]}
               onClick={() => scrollTo(link)}
               initial={{ opacity: 0, y: -20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -49,12 +50,12 @@ export default function Navbar() {
               className="font-mono text-sm text-muted hover:text-accent transition-colors duration-300 relative group"
             >
               <span className="text-accent/50 mr-1">0{i + 1}.</span>
-              {link}
+              {labels[link]}
               <span className="absolute -bottom-1 left-0 w-0 h-px bg-accent group-hover:w-full transition-all duration-300" />
             </motion.button>
           ))}
           <motion.a
-            href="/resume.pdf"
+            href="https://www.instagram.com/arctech.ye/"
             target="_blank"
             rel="noopener noreferrer"
             initial={{ opacity: 0 }}
@@ -62,13 +63,13 @@ export default function Navbar() {
             transition={{ delay: 0.7 }}
             className="font-mono text-sm text-accent border border-accent px-4 py-2 hover:bg-accent hover:text-bg transition-all duration-300"
           >
-            Resume
+            Instagram
           </motion.a>
         </nav>
 
         {/* Mobile hamburger */}
         <button
-          onClick={() => setOpen(!open)}
+          aria-label="Toggle navigation" aria-expanded={open} onClick={() => setOpen(!open)}
           className="md:hidden flex flex-col gap-1.5 p-2"
         >
           <motion.span
@@ -98,14 +99,14 @@ export default function Navbar() {
             <div className="px-6 py-6 flex flex-col gap-4">
               {links.map((link, i) => (
                 <motion.button
-                  key={link}
+                  key={labels[link]}
                   onClick={() => scrollTo(link)}
                   initial={{ opacity: 0, x: -20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: 0.05 * i }}
                   className="font-mono text-sm text-text hover:text-accent transition-colors text-left"
                 >
-                  <span className="text-accent/50 mr-2">0{i + 1}.</span>{link}
+                  <span className="text-accent/50 mr-2">0{i + 1}.</span>{labels[link]}
                 </motion.button>
               ))}
             </div>

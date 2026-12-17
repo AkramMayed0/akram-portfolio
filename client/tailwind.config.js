@@ -9,13 +9,13 @@ export default {
         body: ['"DM Sans"', 'sans-serif'],
       },
       colors: {
-        bg: '#080808',
-        surface: '#0f0f0f',
-        border: '#1a1a1a',
-        accent: '#00ff87',
-        accent2: '#0aefff',
-        muted: '#4a4a4a',
-        text: '#e8e8e8',
+        bg: '#111D2D',
+        surface: '#182638',
+        border: '#334355',
+        accent: '#D66A3C',
+        accent2: '#F3F0E8',
+        muted: '#AEB9C7',
+        text: '#F3F0E8',
       },
       animation: {
         'float': 'float 6s ease-in-out infinite',
@@ -33,8 +33,8 @@ export default {
           '100%': { transform: 'translateY(100vh)' },
         },
         glow: {
-          '0%': { textShadow: '0 0 10px #00ff87, 0 0 20px #00ff87' },
-          '100%': { textShadow: '0 0 20px #00ff87, 0 0 40px #00ff87, 0 0 60px #00ff87' },
+          '0%': { textShadow: '0 0 10px #D66A3C, 0 0 20px #D66A3C' },
+          '100%': { textShadow: '0 0 20px #D66A3C, 0 0 40px #D66A3C, 0 0 60px #D66A3C' },
         }
       }
     },

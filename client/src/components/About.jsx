@@ -2,10 +2,10 @@ import { useInView } from 'react-intersection-observer'
 import { motion } from 'framer-motion'
 
 const stats = [
-  { value: '2+', label: 'Years Experience' },
-  { value: '1', label: 'Projects Shipped' },
-  { value: '1', label: 'Happy Clients' },
-  { value: '∞', label: 'Lines of Code' },
+  { value: 'WEB', label: 'Web Development' },
+  { value: 'APP', label: 'Mobile Applications' },
+  { value: 'UX', label: 'Interface Design' },
+  { value: 'AI', label: 'Automation Solutions' },
 ]
 
 export default function About() {
@@ -29,45 +29,39 @@ export default function About() {
               transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
             >
               <p className="font-mono text-xs text-accent tracking-widest uppercase mb-4">
-                — Who I Am
+                — Who We Are
               </p>
               <h2 className="font-display text-5xl md:text-7xl text-white mb-8 leading-none">
                 ABOUT<br />
-                <span className="text-accent">ME</span>
+                <span className="text-accent">US</span>
               </h2>
 
               <div className="space-y-4 text-muted leading-relaxed">
                 <p>
-                  Hey, I'm <span className="text-text font-medium">Akram</span> — a Full Stack & Flutter Developer
-                  who ships across every platform. Web, mobile, backend — I own the whole thing.
+                  We are <span className="text-text font-medium">Arc Tech</span>, an independent software development team based in Yemen.
                 </p>
                 <p>
-                  On the web side, I build with the <span className="text-accent">MERN stack</span> — 
-                  clean APIs, real-time features, scalable architecture. On mobile, I craft
-                  cross-platform apps with <span className="text-accent">Flutter & Supabase</span> that
-                  feel native and perform like it too.
+                  We provide web and mobile development, interface design and digital solutions for businesses.
                 </p>
                 <p>
-                  I don't just write code — I ship products. Fast, clean, and built to last.
+                  Contact person: Akram Mayed. We focus on understanding each project and building practical software around its needs.
                 </p>
               </div>
 
               <div className="mt-8 flex gap-4">
                 <a
-                  href="https://github.com/AkramMayed0"
+                  href="https://www.instagram.com/arctech.ye/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-mono text-sm text-muted border border-border px-4 py-2 hover:border-accent hover:text-accent transition-all duration-300"
                 >
-                  GitHub
+                  Instagram
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/akram-mayed-763845369/"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#contact"
                   className="font-mono text-sm text-muted border border-border px-4 py-2 hover:border-accent hover:text-accent transition-all duration-300"
                 >
-                  LinkedIn
+                  Contact
                 </a>
               </div>
             </motion.div>
@@ -87,24 +81,24 @@ export default function About() {
                 <span className="w-3 h-3 rounded-full bg-red-500/60" />
                 <span className="w-3 h-3 rounded-full bg-yellow-500/60" />
                 <span className="w-3 h-3 rounded-full bg-green-500/60" />
-                <span className="ml-2 text-muted/40 text-xs">akram.js</span>
+                <span className="ml-2 text-muted/40 text-xs">arctech.js</span>
               </div>
               <div className="space-y-1 text-xs">
-                <p><span className="text-purple-400">const</span> <span className="text-accent2">developer</span> = {'{'}</p>
-                <p className="pl-4"><span className="text-accent">name</span>: <span className="text-yellow-300">"Akram"</span>,</p>
-                <p className="pl-4"><span className="text-accent">role</span>: <span className="text-yellow-300">"Fullstack & Flutter Developer"</span>,</p>
+                <p><span className="text-purple-400">const</span> <span className="text-accent2">team</span> = {'{'}</p>
+                <p className="pl-4"><span className="text-accent">name</span>: <span className="text-yellow-300">"Arc Tech"</span>,</p>
+                <p className="pl-4"><span className="text-accent">role</span>: <span className="text-yellow-300">"Software Development"</span>,</p>
                 <p className="pl-4"><span className="text-accent">webStack</span>: [<span className="text-yellow-300">"MongoDB"</span>, <span className="text-yellow-300">"Express"</span>, <span className="text-yellow-300">"React"</span>, <span className="text-yellow-300">"Node.js"</span>],</p>
                 <p className="pl-4"><span className="text-accent">mobileStack</span>: [<span className="text-yellow-300">"Flutter"</span>, <span className="text-yellow-300">"Supabase"</span>, <span className="text-yellow-300">"Dart"</span>],</p>
                 <p className="pl-4"><span className="text-accent">passion</span>: <span className="text-yellow-300">"Shipping products that matter"</span>,</p>
                 <p className="pl-4"><span className="text-accent">available</span>: <span className="text-green-400">true</span>,</p>
                 <p>{'}'}</p>
-                <p className="mt-3 text-muted">// Web to mobile — I build it all</p>
+                <p className="mt-3 text-muted">// Websites, apps and digital solutions</p>
               </div>
 
               {/* Scanline effect */}
               <div className="absolute inset-0 pointer-events-none"
                 style={{
-                  background: 'repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,255,135,0.01) 2px, rgba(0,255,135,0.01) 4px)'
+                  background: 'repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(214,106,60,0.01) 2px, rgba(214,106,60,0.01) 4px)'
                 }}
               />
             </motion.div>

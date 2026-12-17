@@ -14,7 +14,7 @@ function App() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    const timer = setTimeout(() => setLoading(false), 2200)
+    const timer = setTimeout(() => setLoading(false), 900)
     return () => clearTimeout(timer)
   }, [])
 
@@ -27,13 +27,13 @@ function App() {
         position="bottom-right"
         toastOptions={{
           style: {
-            background: '#0f0f0f',
-            color: '#e8e8e8',
-            border: '1px solid #1a1a1a',
+            background: '#182638',
+            color: '#F3F0E8',
+            border: '1px solid #334355',
             fontFamily: 'DM Sans',
           },
-          success: { iconTheme: { primary: '#00ff87', secondary: '#080808' } },
-          error: { iconTheme: { primary: '#ff4d4d', secondary: '#080808' } },
+          success: { iconTheme: { primary: '#D66A3C', secondary: '#111D2D' } },
+          error: { iconTheme: { primary: '#ff4d4d', secondary: '#111D2D' } },
         }}
       />
       <Navbar />
